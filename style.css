@@ -1,0 +1,106 @@
+/* ===== PENGATURAN UMUM ===== */
+* {
+  margin: 0;              /* hapus jarak bawaan browser */
+  padding: 0;
+  box-sizing: border-box; /* ukuran elemen jadi lebih mudah dihitung */
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f0f4f8;  /* warna latar abu kebiruan */
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== HEADER ===== */
+.header {
+  background: linear-gradient(135deg, #4f46e5, #06b6d4); /* warna gradasi */
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.foto {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;        /* membuat foto jadi bulat */
+  object-fit: cover;         /* foto tidak gepeng */
+  border: 5px solid white;
+  margin-bottom: 15px;
+}
+
+.subjudul {
+  opacity: 0.9;
+}
+
+/* ===== ISI HALAMAN ===== */
+.container {
+  max-width: 700px;          /* lebar maksimal konten */
+  margin: 30px auto;         /* auto = berada di tengah */
+  padding: 0 15px;
+}
+
+/* Kartu putih untuk tiap bagian */
+.kartu {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+/* Efek saat kursor diarahkan ke kartu */
+.kartu:hover {
+  transform: translateY(-4px);
+}
+
+.kartu h2 {
+  color: #4f46e5;
+  margin-bottom: 12px;
+  font-size: 20px;
+}
+
+/* ===== TABEL ===== */
+table {
+  width: 100%;
+}
+
+td {
+  padding: 6px 0;
+  vertical-align: top;
+}
+
+td:first-child {
+  width: 45%;
+  font-weight: bold;
+}
+
+/* ===== LIST ===== */
+ul {
+  padding-left: 20px;
+}
+
+/* ===== TAG HOBI ===== */
+.tag-list {
+  display: flex;             /* susun menyamping */
+  flex-wrap: wrap;           /* turun baris jika sempit */
+  gap: 10px;
+}
+
+.tag {
+  background: #e0e7ff;
+  color: #4f46e5;
+  padding: 6px 14px;
+  border-radius: 20px;       /* ujung membulat */
+  font-size: 14px;
+}
+
+/* ===== FOOTER ===== */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: #1f2937;
+  color: white;
+  font-size: 14px;
+}

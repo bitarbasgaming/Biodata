@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <!-- Pengaturan dasar halaman -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biodata Saya</title>
+
+  <!-- Menghubungkan file CSS (tampilan) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== BAGIAN ATAS (HEADER) ===== -->
+  <header class="header">
+    <!-- Ganti foto.jpg dengan fotomu. Taruh file foto di folder yang sama. -->
+    <img src="foto.jpg" alt="Foto profil" class="foto"
+         onerror="this.src='https://via.placeholder.com/150?text=Foto'">
+    <h1>Nama Lengkapmu</h1>
+    <p class="subjudul">Siswa Kelas 8 | SMP Negeri 1 Contoh</p>
+  </header>
+
+  <!-- ===== ISI HALAMAN ===== -->
+  <main class="container">
+
+    <!-- Kartu 1: Data Pribadi -->
+    <section class="kartu">
+      <h2>📌 Data Pribadi</h2>
+      <table>
+        <tr><td>Nama Lengkap</td><td>: Nama Lengkapmu</td></tr>
+        <tr><td>Nama Panggilan</td><td>: Panggilanmu</td></tr>
+        <tr><td>Tempat, Tanggal Lahir</td><td>: Kota, 1 Januari 2011</td></tr>
+        <tr><td>Jenis Kelamin</td><td>: Laki-laki</td></tr>
+        <tr><td>Agama</td><td>: Islam</td></tr>
+        <tr><td>Alamat</td><td>: Jl. Contoh No. 1, Kota</td></tr>
+      </table>
+    </section>
+
+    <!-- Kartu 2: Pendidikan -->
+    <section class="kartu">
+      <h2>🎓 Pendidikan</h2>
+      <ul>
+        <li>SD Negeri 1 Contoh (2017 - 2023)</li>
+        <li>SMP Negeri 1 Contoh (2023 - sekarang)</li>
+      </ul>
+    </section>
+
+    <!-- Kartu 3: Hobi -->
+    <section class="kartu">
+      <h2>⚽ Hobi</h2>
+      <div class="tag-list">
+        <span class="tag">Sepak Bola</span>
+        <span class="tag">Membaca</span>
+        <span class="tag">Bermain Game</span>
+      </div>
+    </section>
+
+    <!-- Kartu 4: Cita-cita -->
+    <section class="kartu">
+      <h2>🚀 Cita-cita</h2>
+      <p>Ingin menjadi programmer agar bisa membuat aplikasi yang bermanfaat.</p>
+    </section>
+
+    <!-- Kartu 5: Kontak -->
+    <section class="kartu">
+      <h2>📞 Kontak</h2>
+      <p>Email: namamu@email.com</p>
+      <p>Instagram: @usernamemu</p>
+    </section>
+
+  </main>
+
+  <!-- ===== BAGIAN BAWAH (FOOTER) ===== -->
+  <footer class="footer">
+    <p>&copy; 2025 Nama Lengkapmu. Dibuat dengan HTML &amp; CSS.</p>
+  </footer>
+
+</body>
+</html>
